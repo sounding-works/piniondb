@@ -4,7 +4,7 @@ SkipprDB is a strongly consistent partitioned key-value database with native SQL
 
 **Status:** design. Not shipping.
 
-Working title **SkipprDB**. Crate name **`skipprdb`**. License: **Apache-2.0**. One crate, one owner state machine, one ACK contract ([cluster.md](./cluster.md) §1.1, [verify.md](./verify.md)). Every KV op takes **`table_id`**. Languages are KV (`SkipprEngine`) and native SQL ([sql.md](./sql.md)). The engine **MUST NOT** know tenant, namespace, or product-queue types.
+Working title **PinionDB**. Crate name **`skipprdb`**. License: **PolyForm Shield 1.0.0** (copyright Paul Hudson; Sounding Works Ltd has sole commercial exploitation rights). One crate, one owner state machine, one ACK contract ([cluster.md](./cluster.md) §1.1, [verify.md](./verify.md)). Every KV op takes **`table_id`**. Languages are KV (`SkipprEngine`) and native SQL ([sql.md](./sql.md)). The engine **MUST NOT** know tenant, namespace, or product-queue types.
 
 An implementation that satisfies every MUST in the chapters below **and** is green under [verify.md](./verify.md) is a SkipprDB. Code without a deterministic test for a MUST is not SkipprDB.
 
@@ -35,7 +35,7 @@ The engine takes WAL + page devices (or files) it was given; missing ⇒ fail cl
 
 ### License
 
-SkipprDB is licensed under **Apache-2.0**.
+PinionDB is licensed under **PolyForm Shield 1.0.0**. Copyright Paul Hudson. Sounding Works Ltd has the sole right to commercially exploit this software.
 
 ## Three tiers
 

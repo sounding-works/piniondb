@@ -1,8 +1,8 @@
-# AGENTS.md — SkipprDB
+# AGENTS.md — PinionDB
 
-This repository is **SkipprDB**: a standalone strongly consistent partitioned key-value database with native SQL. It is **not** Skippr Cloud, FoundationDB, or DynamoDB.
+This repository is **PinionDB**: a standalone strongly consistent partitioned key-value database with native SQL. It is **not** Skippr Cloud, FoundationDB, or DynamoDB.
 
-License: **Apache-2.0**.
+License: **PolyForm Shield 1.0.0**. Copyright Paul Hudson. Sounding Works Ltd has sole commercial exploitation rights.
 
 ## Specs
 

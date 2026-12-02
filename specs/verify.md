@@ -105,7 +105,7 @@ The harness **MUST** be able to:
 - PathOp::Set of one field does not WAL the whole after-image; empty-path Set is Put.
 - INCLUDE covering attributes on a v1 index WAL are unrepresentable (future consideration).
 - WAL ACK is quorum Q of N (`N=5` → 3, `N=7` → 4); RF=3 as a constant is unrepresentable.
-- Apache-2.0 is the crate license.
+- PolyForm Shield 1.0.0 is the crate license.
 - `put(&[u8])` is unrepresentable; `Document` decode of junk fails closed.
 - `restore_table` of a complete `pitr_seq` is bit-identical on replay; incomplete Isolated; fence Isolates Puts; fake object store in `cargo test`.
 - SQL `UPDATE` / `DELETE` without a user transaction: `query()` pages of 100 with `start_after`, one `transact` per page until empty; `SET path = literal` is PathOp::Set; re-scan from the start of WHERE is forbidden.
